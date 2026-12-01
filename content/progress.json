@@ -1,10 +1,10 @@
 {
   "literature_modern": {
-    "next_index": 35,
+    "next_index": 36,
     "cycled": false
   },
   "english": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "legends_ua": {
@@ -12,23 +12,23 @@
     "cycled": false
   },
   "space": {
-    "next_index": 41,
+    "next_index": 42,
     "cycled": false
   },
   "useless_facts": {
-    "next_index": 27,
+    "next_index": 28,
     "cycled": false
   },
   "medicine": {
-    "next_index": 27,
+    "next_index": 28,
     "cycled": false
   },
   "ukrainian_words": {
-    "next_index": 27,
+    "next_index": 28,
     "cycled": false
   },
   "japanese": {
-    "next_index": 27,
+    "next_index": 28,
     "cycled": false
   },
   "kids": {
@@ -92,7 +92,7 @@
     "cycled": false
   },
   "legends_world": {
-    "next_index": 9,
+    "next_index": 10,
     "cycled": false
   },
   "popculture": {
