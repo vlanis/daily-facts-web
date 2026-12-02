@@ -32,19 +32,19 @@
     "cycled": false
   },
   "kids": {
-    "next_index": 56,
+    "next_index": 57,
     "cycled": false
   },
   "legends_urban": {
-    "next_index": 24,
+    "next_index": 25,
     "cycled": false
   },
   "technology": {
-    "next_index": 42,
+    "next_index": 43,
     "cycled": false
   },
   "ukrainian_language": {
-    "next_index": 42,
+    "next_index": 43,
     "cycled": false
   },
   "history_ua": {
@@ -52,15 +52,15 @@
     "cycled": true
   },
   "legends_japan": {
-    "next_index": 28,
+    "next_index": 29,
     "cycled": false
   },
   "guinness": {
-    "next_index": 14,
+    "next_index": 15,
     "cycled": false
   },
   "predictions": {
-    "next_index": 14,
+    "next_index": 15,
     "cycled": false
   },
   "literature_ua": {
@@ -132,7 +132,7 @@
     "cycled": false
   },
   "history_ancient": {
-    "next_index": 7,
+    "next_index": 8,
     "cycled": false
   },
   "literature": {
