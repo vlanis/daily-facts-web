@@ -1,10 +1,10 @@
 {
   "literature_modern": {
-    "next_index": 37,
+    "next_index": 38,
     "cycled": false
   },
   "english": {
-    "next_index": 33,
+    "next_index": 34,
     "cycled": false
   },
   "legends_ua": {
@@ -12,23 +12,23 @@
     "cycled": false
   },
   "space": {
-    "next_index": 44,
+    "next_index": 45,
     "cycled": false
   },
   "useless_facts": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "medicine": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "ukrainian_words": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "japanese": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "kids": {
@@ -36,7 +36,7 @@
     "cycled": false
   },
   "legends_urban": {
-    "next_index": 25,
+    "next_index": 26,
     "cycled": false
   },
   "technology": {
