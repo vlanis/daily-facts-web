@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "slots": [
+    {
+      "slot": "Literature",
+      "topic": "literature",
+      "fact": "Оскар Вайлд написав лише один роман — «Портрет Доріана Ґрея». Журнальну публікацію 1890 року редактор скоротив без відома автора, вилучивши фрагменти, які вважав надто відвертими. Повний авторський текст надрукували аж 2011 року.",
+      "repeat": false,
+      "pool": 3
+    },
+    {
+      "slot": "English",
+      "topic": "english",
+      "fact": "British \"flat\", American \"apartment\"; British \"lift\", American \"elevator\"; British \"biscuit\", American \"cookie\". But a British \"biscuit\" is closer to the American \"cookie\", while an American \"biscuit\" is a soft savoury scone.",
+      "repeat": false,
+      "pool": 2
+    },
+    {
+      "slot": "Popculture",
+      "topic": "popculture",
+      "fact": "Червоні черевички Дороті з «Чарівника країни Оз» у книжці були срібними. Колір змінили для фільму, щоб похизуватися новою кольоровою технологією Technicolor. 2005 року одну пару вкрали з музею — знайшли її лише 2018-го.",
+      "repeat": false,
+      "pool": 2
+    },
+    {
+      "slot": "Space",
+      "topic": "space",
+      "fact": "Сонце не жовте, а біле. Жовтуватим воно здається через земну атмосферу, а з орбіти астронавти бачать його білим.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Medicine",
+      "topic": "medicine",
+      "fact": "У темряві зіниця розширюється майже вчетверо в діаметрі порівняно з яскравим сонцем. А ще вона трохи розширюється, коли людина зосереджено думає або бачить щось цікаве.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Urban Dictionary",
+      "topic": "urban_dictionary",
+      "fact": "**Lit** — exciting, excellent, full of energy, usually about a party or event. *\"That concert was lit.\"* Older slang for drunk, which still survives in some contexts.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Things",
+      "topic": "gardening",
+      "fact": "Рослини на підвіконні тягнуться до вікна не тому, що «люблять сонце», а через гормон ауксин: він накопичується в затіненому боці стебла і змушує клітини там видовжуватися сильніше. Стебло вигинається саме через цю нерівномірність.",
+      "repeat": false,
+      "pool": 3
+    }
+  ]
+}

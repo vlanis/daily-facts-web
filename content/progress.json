@@ -4,7 +4,7 @@
     "cycled": false
   },
   "english": {
-    "next_index": 34,
+    "next_index": 35,
     "cycled": false
   },
   "legends_ua": {
@@ -12,7 +12,7 @@
     "cycled": false
   },
   "space": {
-    "next_index": 45,
+    "next_index": 46,
     "cycled": false
   },
   "useless_facts": {
@@ -20,7 +20,7 @@
     "cycled": false
   },
   "medicine": {
-    "next_index": 30,
+    "next_index": 31,
     "cycled": false
   },
   "ukrainian_words": {
@@ -76,7 +76,7 @@
     "cycled": false
   },
   "urban_dictionary": {
-    "next_index": 30,
+    "next_index": 31,
     "cycled": false
   },
   "animals": {
@@ -96,7 +96,7 @@
     "cycled": false
   },
   "popculture": {
-    "next_index": 23,
+    "next_index": 24,
     "cycled": false
   },
   "book_fantasy": {
@@ -112,7 +112,7 @@
     "cycled": false
   },
   "gardening": {
-    "next_index": 9,
+    "next_index": 10,
     "cycled": false
   },
   "movie": {
@@ -136,7 +136,7 @@
     "cycled": false
   },
   "literature": {
-    "next_index": 13,
+    "next_index": 14,
     "cycled": false
   },
   "cartoon": {
