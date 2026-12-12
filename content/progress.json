@@ -4,15 +4,15 @@
     "cycled": false
   },
   "english": {
-    "next_index": 35,
+    "next_index": 36,
     "cycled": false
   },
   "legends_ua": {
-    "next_index": 26,
+    "next_index": 27,
     "cycled": false
   },
   "space": {
-    "next_index": 46,
+    "next_index": 47,
     "cycled": false
   },
   "useless_facts": {
@@ -24,7 +24,7 @@
     "cycled": false
   },
   "ukrainian_words": {
-    "next_index": 30,
+    "next_index": 31,
     "cycled": false
   },
   "japanese": {
@@ -64,7 +64,7 @@
     "cycled": false
   },
   "literature_ua": {
-    "next_index": 24,
+    "next_index": 25,
     "cycled": false
   },
   "english_words": {
@@ -72,7 +72,7 @@
     "cycled": true
   },
   "popculture_modern": {
-    "next_index": 22,
+    "next_index": 23,
     "cycled": false
   },
   "urban_dictionary": {
@@ -128,7 +128,7 @@
     "cycled": false
   },
   "book_fiction": {
-    "next_index": 7,
+    "next_index": 8,
     "cycled": false
   },
   "history_ancient": {
@@ -148,7 +148,7 @@
     "cycled": false
   },
   "videogames": {
-    "next_index": 5,
+    "next_index": 6,
     "cycled": false
   },
   "porn": {
