@@ -1,54 +1,61 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "slots": [
     {
-      "slot": "Literature",
-      "topic": "literature_ua",
-      "fact": "Справжнє ім'я Лесі Українки — Лариса Косач. Псевдонім вона взяла в тринадцять років, коли її перший вірш «Конвалія» надрукували у львівському журналі «Зоря».",
-      "repeat": false,
-      "pool": 3
-    },
-    {
-      "slot": "English",
-      "topic": "english",
-      "fact": "The second conditional is for unreal or unlikely situations: \"If I won the lottery, I would travel.\" Note \"if I were\" is standard for all persons in careful English — \"If I were you…\" — though \"if I was\" is common in speech.",
-      "repeat": false,
-      "pool": 2
-    },
-    {
-      "slot": "Popculture",
-      "topic": "popculture",
-      "fact": "Фраза «Play it again, Sam» у «Касабланці» ніколи не звучить. Героїня Берґман каже «Play it, Sam», а Боґарт — «You played it for her, you can play it for me».",
-      "repeat": false,
-      "pool": 2
-    },
-    {
-      "slot": "Space",
-      "topic": "space",
-      "fact": "Венера — найгарячіша планета Сонячної системи, хоча Меркурій ближчий до Сонця. Густа атмосфера з вуглекислого газу утримує тепло, і на поверхні близько 465 °C — досить, щоб розплавити свинець.",
+      "slot": "Fact for a kid",
+      "topic": "kids",
+      "fact": "Метелик спочатку був гусінню. Усередині лялечки гусінь майже повністю розчиняється в рідину — а потім із неї складається зовсім нова тварина з крилами.",
       "repeat": false,
       "pool": 1
     },
     {
-      "slot": "Medicine",
-      "topic": "medicine",
-      "fact": "У кожному оці є сліпа пляма — місце, де зоровий нерв виходить із сітківки й немає світлочутливих клітин. Ми її не помічаємо, бо мозок заповнює прогалину з того, що бачить навколо.",
+      "slot": "Modern Literature",
+      "topic": "literature_modern",
+      "fact": "Пол Бітті 2016 року став першим американцем, який отримав Букерівську премію — за сатиру «Розпродаж». Правила відкрили для авторів зі США лише за два роки до того.",
       "repeat": false,
       "pool": 1
     },
     {
-      "slot": "Urban Dictionary",
-      "topic": "urban_dictionary",
-      "fact": "**FOMO** — fear of missing out, the anxiety that others are having fun without you. Its opposite, **JOMO**, is the joy of missing out — happily staying in.",
+      "slot": "Ukranian Legends",
+      "topic": "legends_ua",
+      "fact": "На Святвечір на стіл ставили зайву тарілку — для душ померлих родичів, що, за повір'ям, приходять цієї ночі вечеряти разом із живими. Ложки на ніч не прибирали, щоб душам було чим їсти.",
       "repeat": false,
       "pool": 1
     },
     {
-      "slot": "Things",
-      "topic": "cooking",
-      "fact": "Цибуля змушує плакати через газ, який утворюється, коли ножем руйнуються її клітини. Гострий ніж ріже чистіше й пошкоджує менше клітин — тож і сліз менше, ніж від тупого.",
+      "slot": "Technology",
+      "topic": "technology",
+      "fact": "Консервна бляшанка з'явилася 1810 року, а консервний ніж — лише через кілька десятиліть. Перші бляшанки відкривали молотком і долотом.",
       "repeat": false,
-      "pool": 3
+      "pool": 1
+    },
+    {
+      "slot": "Ukrainian Language",
+      "topic": "ukrainian_language",
+      "fact": "Слово «майструвати» прийшло з німецького «Meister» через польську, як і «малювати» — від німецького «malen». Обидва давно стали «своїми».",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Travel",
+      "topic": "travel",
+      "fact": "Дністровський каньйон — один із найбільших у Європі: понад двісті п'ятдесят кілометрів завдовжки. Уздовж нього тягнуться скелі, печери й водоспади, зокрема Червоногородський — один із найвищих рівнинних водоспадів України.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Japanese",
+      "topic": "japanese",
+      "fact": "Японські склади мають однакову тривалість — «мора». Тому «Токьо:» має не два склади, а чотири мори: то-о-кьо-о. Подовження голосного змінює значення: «обасан» — тітка, «оба:сан» — бабуся.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Painting",
+      "topic": "painting",
+      "fact": "Ян ван Ейк, «Портрет подружжя Арнольфіні» (1434). У круглому дзеркалі на стіні відбиваються ще двоє людей, що входять у кімнату, а над ним підпис: «Ян ван Ейк був тут. 1434». Можливо, одним із тих двох є сам художник. Подивитися: https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg",
+      "repeat": false,
+      "pool": 1
     }
   ]
 }
