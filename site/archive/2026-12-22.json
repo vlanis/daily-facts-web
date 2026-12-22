@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "slots": [
+    {
+      "slot": "Modern Literature",
+      "topic": "literature_modern",
+      "fact": "Тед Чан за кілька десятиліть написав приблизно два десятки оповідань — і жодного роману. Цього вистачило, щоб зібрати майже всі головні фантастичні премії; за одним із його оповідань зняли фільм «Прибуття».",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "English",
+      "topic": "english",
+      "fact": "\"Its\" and \"it's\" are different words. \"It's\" is always \"it is\" or \"it has\"; \"its\" is the possessive, with no apostrophe: \"The company changed its name.\" If you can expand it to \"it is\", you need the apostrophe.",
+      "repeat": false,
+      "pool": 2
+    },
+    {
+      "slot": "Legends",
+      "topic": "legends_ua",
+      "fact": "Дідух — сніп, який вносили в хату на Святвечір, — уособлював духа предків-«дідів». За повір'ям, він оберігав родину до Водохреща, а потім його спалювали або віддавали худобі.",
+      "repeat": false,
+      "pool": 3
+    },
+    {
+      "slot": "Space",
+      "topic": "space",
+      "fact": "Уран лежить на боці — його вісь нахилена майже на 98 градусів. Через це кожен полюс планети по 42 роки купається в сонці, а потім стільки ж — у темряві.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Useless Facts",
+      "topic": "useless_facts",
+      "fact": "Восьминоги вміють бачити шкірою: у їхній шкірі знайшли ті самі світлочутливі білки, що й в очах.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Medicine",
+      "topic": "medicine",
+      "fact": "Людина — чи не єдиний ссавець, у якого білки очей помітно білі. Вчені припускають, що так легше бачити, куди дивиться інший, — і це допомагало нашим предкам співпрацювати.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Words",
+      "topic": "ukrainian_words",
+      "fact": "«Бевзь» — дурень, телепень.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Japanese",
+      "topic": "japanese",
+      "fact": "«Кавайї» — «милий», одне з найуживаніших слів японської. Історично воно походить від слова, що означало «жалюгідний, такий, що викликає жаль».",
+      "repeat": false,
+      "pool": 1
+    }
+  ]
+}
