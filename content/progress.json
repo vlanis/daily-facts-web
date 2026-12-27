@@ -4,7 +4,7 @@
     "cycled": false
   },
   "english": {
-    "next_index": 44,
+    "next_index": 45,
     "cycled": false
   },
   "legends_ua": {
@@ -16,7 +16,7 @@
     "cycled": false
   },
   "useless_facts": {
-    "next_index": 34,
+    "next_index": 35,
     "cycled": false
   },
   "medicine": {
@@ -32,7 +32,7 @@
     "cycled": false
   },
   "kids": {
-    "next_index": 70,
+    "next_index": 71,
     "cycled": false
   },
   "legends_urban": {
@@ -52,7 +52,7 @@
     "cycled": true
   },
   "legends_japan": {
-    "next_index": 35,
+    "next_index": 36,
     "cycled": false
   },
   "guinness": {
@@ -84,7 +84,7 @@
     "cycled": false
   },
   "travel": {
-    "next_index": 35,
+    "next_index": 36,
     "cycled": false
   },
   "painting": {
@@ -108,7 +108,7 @@
     "cycled": false
   },
   "verse": {
-    "next_index": 17,
+    "next_index": 18,
     "cycled": false
   },
   "gardening": {
@@ -132,7 +132,7 @@
     "cycled": false
   },
   "history_ancient": {
-    "next_index": 11,
+    "next_index": 12,
     "cycled": false
   },
   "literature": {
@@ -148,7 +148,7 @@
     "cycled": false
   },
   "videogames": {
-    "next_index": 7,
+    "next_index": 8,
     "cycled": false
   },
   "porn": {
