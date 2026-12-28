@@ -32,7 +32,7 @@
     "cycled": false
   },
   "kids": {
-    "next_index": 71,
+    "next_index": 72,
     "cycled": false
   },
   "legends_urban": {
@@ -40,11 +40,11 @@
     "cycled": false
   },
   "technology": {
-    "next_index": 53,
+    "next_index": 54,
     "cycled": false
   },
   "ukrainian_language": {
-    "next_index": 53,
+    "next_index": 54,
     "cycled": false
   },
   "history_ua": {
@@ -64,7 +64,7 @@
     "cycled": false
   },
   "literature_ua": {
-    "next_index": 29,
+    "next_index": 30,
     "cycled": false
   },
   "english_words": {
@@ -72,11 +72,11 @@
     "cycled": true
   },
   "popculture_modern": {
-    "next_index": 25,
+    "next_index": 26,
     "cycled": false
   },
   "urban_dictionary": {
-    "next_index": 35,
+    "next_index": 36,
     "cycled": false
   },
   "animals": {
@@ -120,11 +120,11 @@
     "cycled": false
   },
   "phrase": {
-    "next_index": 17,
+    "next_index": 18,
     "cycled": false
   },
   "cooking": {
-    "next_index": 12,
+    "next_index": 13,
     "cycled": false
   },
   "book_fiction": {
@@ -140,7 +140,7 @@
     "cycled": false
   },
   "cartoon": {
-    "next_index": 9,
+    "next_index": 10,
     "cycled": false
   },
   "history_modern": {
