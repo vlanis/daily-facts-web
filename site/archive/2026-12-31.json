@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-31",
+  "slots": [
+    {
+      "slot": "Literature",
+      "topic": "literature_ua",
+      "fact": "Повість «Захар Беркут» Франко написав на конкурс львівського журналу «Зоря» на найкращу історичну повість — і виграв. Твір вийшов 1883 року, а подія в ньому — оборона карпатської громади від монголів 1241 року.",
+      "repeat": false,
+      "pool": 3
+    },
+    {
+      "slot": "English",
+      "topic": "english",
+      "fact": "\"Robot\" entered English from Czech. Karel Čapek's 1920 play «R.U.R.» introduced it, from «robota», meaning forced labour; his brother Josef suggested the word.",
+      "repeat": false,
+      "pool": 2
+    },
+    {
+      "slot": "Popculture",
+      "topic": "popculture",
+      "fact": "«Ромео й Джульєтта» у 1950-х стала «Вестсайдською історією»: мюзикл переніс сюжет у нью-йоркські банди. Фільм 1961 року отримав десять «Оскарів» — рекорд для мюзиклів.",
+      "repeat": false,
+      "pool": 2
+    },
+    {
+      "slot": "Space",
+      "topic": "space",
+      "fact": "Кільця Сатурна неймовірно тонкі: при ширині в сотні тисяч кілометрів їхня товщина здебільшого — десятки метрів. Якби зменшити їх до розміру аркуша паперу, вони були б у тисячі разів тонші за нього.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Medicine",
+      "topic": "medicine",
+      "fact": "Шлунковий сік — це розчин соляної кислоти з pH близько 1,5–2, тобто він кисліший за лимонний сік. Шлунок не перетравлює сам себе лише завдяки шару слизу, що постійно оновлюється.",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Urban Dictionary",
+      "topic": "urban_dictionary",
+      "fact": "**Simp** — someone who does far too much for a person they're attracted to, hoping to win them over. Mocking, often unfair. *\"He drove four hours just to bring her coffee — total simp.\"*",
+      "repeat": false,
+      "pool": 1
+    },
+    {
+      "slot": "Things",
+      "topic": "cooking",
+      "fact": "Помідори не люблять холодильника: нижче приблизно десяти градусів у них руйнуються ферменти, що відповідають за аромат. Стиглі краще тримати на столі й з'їсти за кілька днів.",
+      "repeat": false,
+      "pool": 3
+    }
+  ]
+}
